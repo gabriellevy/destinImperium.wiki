@@ -11,3 +11,5 @@ https://warhammer40k.fandom.com/wiki/Tech-Priest#Magos
 https://warhammer40k.fandom.com/wiki/Explorator
 https://warhammer40k.fandom.com/wiki/Adeptus_Mechanicus#Post-Heresy_Adeptus_Mechanicus_Forge_World_Hierarchy
 
+## culte Genestealer
+https://wh40k.lexicanum.com/wiki/Genestealer_Magus
