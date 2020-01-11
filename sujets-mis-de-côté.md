@@ -20,3 +20,9 @@ https://wh40k.lexicanum.com/wiki/Genestealer_Magus
 * pouvoirs : https://warhammer40k.fandom.com/wiki/Sanctioned_Psyker#Psychic_Powers
 * https://warhammer40k.fandom.com/wiki/Psyker#Astra_Militarum
 * https://warhammer40k.fandom.com/wiki/Astropaths#Astropathic_Communication
+
+## Planètes
+* https://warhammer40k.fandom.com/wiki/Planets_of_Warhammer_40,000 (planète suivante Balecaster)
+* https://warhammer40k.fandom.com/wiki/Shrine_World
+* https://warhammer40k.fandom.com/wiki/Pleasure_World
+* https://warhammer40k.fandom.com/wiki/Fortress_World
