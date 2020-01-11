@@ -14,3 +14,9 @@ https://warhammer40k.fandom.com/wiki/Chaos_Cult#The_Nature_of_the_Enemy
 
 ## culte Genestealer
 https://wh40k.lexicanum.com/wiki/Genestealer_Magus
+
+## Psykers : 
+* https://warhammer40k.fandom.com/wiki/Primaris_Psyker
+* pouvoirs : https://warhammer40k.fandom.com/wiki/Sanctioned_Psyker#Psychic_Powers
+* https://warhammer40k.fandom.com/wiki/Psyker#Astra_Militarum
+* https://warhammer40k.fandom.com/wiki/Astropaths#Astropathic_Communication
